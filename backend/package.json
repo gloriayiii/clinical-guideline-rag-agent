@@ -1,0 +1,16 @@
+{
+  "name": "clinical-guideline-rag-agent-backend",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Express backend for a low back pain clinical guideline RAG agent.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
